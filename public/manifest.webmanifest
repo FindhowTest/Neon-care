@@ -1,0 +1,20 @@
+{
+  "name": "早延托登載系統",
+  "short_name": "早延托",
+  "description": "小朋友每日出缺席、早托、延托、體溫與月統計登載系統。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
